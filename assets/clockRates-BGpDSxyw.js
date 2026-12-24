@@ -1,0 +1,1 @@
+var e=e=>1.5+2.1*e,t=(t,n)=>Math.sqrt(1-t/e(n)),n=(e,t)=>.95-1.85*e/(.35+1.25*t);export{e as n,t as r,n as t};
