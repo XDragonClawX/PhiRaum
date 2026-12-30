@@ -1,0 +1,1 @@
+function e(e){return Math.max(0,Math.min(50,Math.round(e.terms??0)))}function t(t){let n=e(t);return n>0?Array.from({length:n},(e,t)=>({k:2*t+1,amp:1/(2*t+1)})):Array.from({length:8},(e,n)=>({k:n+1,amp:t[`h${n+1}`]??0}))}function n(t,n){let r=e(t);return r===0?t[`h${n}`]??0:n%2==1&&(n+1)/2<=r?1/n:0}export{n,e as r,t};
